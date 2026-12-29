@@ -1,0 +1,20 @@
+{
+  "name": "opencode-gravar",
+  "version": "0.2.0",
+  "description": "Gravação de voz no composer do OpenCode com isolamento de ruído (supressão do Chromium + passa-alta + gate adaptativo) para narração de vídeos. Salva WAV no workspace.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./gui-experimental": "./plugin.toml",
+    "./rpc": "./rpc.js"
+  },
+  "files": [
+    "index.js",
+    "rpc.js",
+    "plugin.toml",
+    "gui",
+    "dist/gui-experimental.cjs"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+id = "gravar-voz"
+name = "Gravar Voz"
+version = "0.2.0"
+contract = "1.23"
+description = "Grava áudio no composer para narração de vídeos e salva WAV no workspace."
+entry = "gui/init.js"
+capabilities = ["microphone", "server-rpc"]
+license = "MIT"
